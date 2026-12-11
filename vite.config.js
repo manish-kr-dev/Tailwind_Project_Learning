@@ -8,8 +8,15 @@ export default defineConfig({
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
+<<<<<<< HEAD
   plugins: 
     [react(),
      tailwindcss(),
     ],
+=======
+  plugins: [
+    react(),
+    tailwindcss()
+  ],
+>>>>>>> ae6a502289f6c605176536d9ffd73879dba6a20a
 })

@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "vite-project",
+=======
+  "name": "profile-card",
+>>>>>>> ae6a502289f6c605176536d9ffd73879dba6a20a
   "private": true,
   "version": "0.0.0",
   "type": "module",
